@@ -22,7 +22,9 @@
 
 <br>
 
-## About Me
+<a name="about-me"></a>
+
+## <img src="assets/heading-about-me.svg" width="26" height="26" align="absmiddle" alt=""> About Me
 
 Hi, I'm **Luiggy Encarnación**. I build networks, test their defenses and write Python tools to investigate what happened. I study Information Security (*Tecnólogo en Seguridad Informática*) at **Instituto Tecnológico de Las Américas (ITLA)**, 2025–2027.
 
@@ -32,7 +34,9 @@ I like following a connection from end to end. Which route did it take? Which fi
 
 <br>
 
-## Interests
+<a name="interests"></a>
+
+## <img src="assets/heading-interests.svg" width="26" height="26" align="absmiddle" alt=""> Interests
 
 | 🛡️ Security | ☁️ Infrastructure & Automation |
 | --- | --- |
@@ -43,11 +47,11 @@ I like following a connection from end to end. Which route did it take? Which fi
 
 <br>
 
-## Skills
+<a name="skills"></a>
 
-<p><img src="assets/skill-networking.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Networking &amp; Firewalls</strong></p>
+## <img src="assets/heading-skills.svg" width="26" height="26" align="absmiddle" alt=""> Skills
 
-I configure Cisco networks and FortiGate firewalls, build IPsec VPNs in GNS3 and trace traffic with Wireshark.
+<p><img src="assets/skill-networking.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Networking &amp; Firewalls</strong> · I configure Cisco networks, FortiGate firewalls and IPsec VPNs.</p>
 
 <p>
 <img alt="Cisco IOS" src="https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=for-the-badge&amp;logo=cisco&amp;logoColor=white">
@@ -57,11 +61,7 @@ I configure Cisco networks and FortiGate firewalls, build IPsec VPNs in GNS3 and
 <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white">
 </p>
 
-<br>
-
-<p><img src="assets/skill-systems.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Systems &amp; Identity</strong></p>
-
-I administer and harden Windows Server and Linux systems and manage access through Active Directory.
+<p><img src="assets/skill-systems.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Systems &amp; Identity</strong> · I harden Windows and Linux servers and manage Active Directory.</p>
 
 <p>
 <img alt="Windows Server" src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge">
@@ -69,11 +69,7 @@ I administer and harden Windows Server and Linux systems and manage access throu
 <img alt="Active Directory" src="https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge">
 </p>
 
-<br>
-
-<p><img src="assets/skill-offensive.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Offensive Security</strong></p>
-
-I write Python scripts for authorized network testing and use Kali Linux and OWASP ZAP in web security labs and CTFs.
+<p><img src="assets/skill-offensive.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Offensive Security</strong> · I use Python, Kali Linux and ZAP to test networks and web apps in labs.</p>
 
 <p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
@@ -81,22 +77,14 @@ I write Python scripts for authorized network testing and use Kali Linux and OWA
 <img alt="OWASP ZAP" src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&amp;logo=owasp&amp;logoColor=white">
 </p>
 
-<br>
-
-<p><img src="assets/skill-security.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Security Monitoring</strong></p>
-
-I investigate security events in Wazuh, track service health with Zabbix and use Python to correlate SIEM logs.
+<p><img src="assets/skill-security.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Security Monitoring</strong> · I analyze Wazuh alerts, correlate logs and monitor services with Zabbix.</p>
 
 <p>
 <img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge">
 <img alt="Zabbix" src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge">
 </p>
 
-<br>
-
-<p><img src="assets/skill-cloud.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Cloud &amp; Virtualization</strong></p>
-
-I work with AWS, Azure and DigitalOcean and run virtual machines on VMware and Proxmox.
+<p><img src="assets/skill-cloud.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Cloud &amp; Virtualization</strong> · I run cloud workloads and manage virtual machines on VMware and Proxmox.</p>
 
 <p>
 <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge">
@@ -106,11 +94,7 @@ I work with AWS, Azure and DigitalOcean and run virtual machines on VMware and P
 <img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&amp;logo=proxmox&amp;logoColor=white">
 </p>
 
-<br>
-
-<p><img src="assets/skill-automation.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Automation &amp; Tooling</strong></p>
-
-I automate routine tasks with Bash and PowerShell, track changes with Git and use Docker to reproduce lab environments.
+<p><img src="assets/skill-automation.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Automation &amp; Tooling</strong> · I script routine tasks, track changes with Git and build Docker labs.</p>
 
 <p>
 <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white">
@@ -121,9 +105,13 @@ I automate routine tasks with Bash and PowerShell, track changes with Git and us
 
 <br>
 
-## Labs
+<a name="labs"></a>
+
+## <img src="assets/heading-labs.svg" width="26" height="26" align="absmiddle" alt=""> Labs
 
 Open a topic to explore the repositories. Video walkthroughs are in Spanish.
+
+<br>
 
 <p><img src="assets/lab1.svg" width="100%" alt="Networking &amp; Security"></p>
 
@@ -161,11 +149,9 @@ Open a topic to explore the repositories. Video walkthroughs are in Spanish.
   </tbody>
 </table>
 
-<img src="assets/divider.svg" alt="" width="100%" height="56">
+<img src="assets/divider.svg" alt="" width="100%" height="28">
 
 </details>
-
-<br>
 
 <p><img src="assets/lab2.svg" width="100%" alt="Systems Administration &amp; Security"></p>
 
@@ -187,11 +173,9 @@ Open a topic to explore the repositories. Video walkthroughs are in Spanish.
   </tbody>
 </table>
 
-<img src="assets/divider.svg" alt="" width="100%" height="56">
+<img src="assets/divider.svg" alt="" width="100%" height="28">
 
 </details>
-
-<br>
 
 <p><img src="assets/lab3.svg" width="100%" alt="Blue Team &amp; SOC"></p>
 
@@ -211,11 +195,9 @@ Open a topic to explore the repositories. Video walkthroughs are in Spanish.
   </tbody>
 </table>
 
-<img src="assets/divider.svg" alt="" width="100%" height="56">
+<img src="assets/divider.svg" alt="" width="100%" height="28">
 
 </details>
-
-<br>
 
 <p><img src="assets/lab4.svg" width="100%" alt="Offensive Security"></p>
 
@@ -252,11 +234,9 @@ These exercises run in isolated, authorized lab environments.
   </tbody>
 </table>
 
-<img src="assets/divider.svg" alt="" width="100%" height="56">
+<img src="assets/divider.svg" alt="" width="100%" height="28">
 
 </details>
-
-<br>
 
 <p><img src="assets/lab5.svg" width="100%" alt="Cloud &amp; DevSecOps"></p>
 
@@ -275,13 +255,15 @@ These exercises run in isolated, authorized lab environments.
 
 -->
 
-<img src="assets/divider.svg" alt="" width="100%" height="56">
+<img src="assets/divider.svg" alt="" width="100%" height="28">
 
 </details>
 
 <br>
 
-## Credentials
+<a name="credentials"></a>
+
+## <img src="assets/heading-credentials.svg" width="26" height="26" align="absmiddle" alt=""> Credentials
 
 <h3 align="center">Certifications &amp; Digital Badges</h3>
 
@@ -300,14 +282,16 @@ These exercises run in isolated, authorized lab environments.
   <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly">View my public badges on Credly ↗</a>
 </p>
 
-<br>
-
 ### Education & Professional Development
+
+<br>
 
 <p><img src="assets/cert1.svg" width="100%" alt="Cybersecurity"></p>
 
 <details>
 <summary><strong>View Cybersecurity Credentials</strong></summary>
+
+<br>
 
 | Credential or Activity | Issuer | Type |
 | --- | --- | --- |
@@ -321,16 +305,16 @@ These exercises run in isolated, authorized lab environments.
 | Tu ID, Nuestro ID, Ataques RFID | HackConRD 2025 | Workshop |
 | Atacando & Defendiendo AD | HackConRD 2025 | Workshop |
 
-<img src="assets/divider.svg" alt="" width="100%" height="56">
+<img src="assets/divider.svg" alt="" width="100%" height="28">
 
 </details>
-
-<br>
 
 <p><img src="assets/cert2.svg" width="100%" alt="Cloud &amp; Infrastructure"></p>
 
 <details>
 <summary><strong>View Cloud &amp; Infrastructure Credentials</strong></summary>
+
+<br>
 
 | Credential or Activity | Issuer | Type |
 | --- | --- | --- |
@@ -340,16 +324,16 @@ These exercises run in isolated, authorized lab environments.
 | AWS Cloud Practitioner Essentials | AWS | Course |
 | AWS Educate Getting Started with Storage | AWS | Training Badge |
 
-<img src="assets/divider.svg" alt="" width="100%" height="56">
+<img src="assets/divider.svg" alt="" width="100%" height="28">
 
 </details>
-
-<br>
 
 <p><img src="assets/cert3.svg" width="100%" alt="Networking &amp; Systems"></p>
 
 <details>
 <summary><strong>View Networking &amp; Systems Credentials</strong></summary>
+
+<br>
 
 | Credential or Activity | Issuer | Type |
 | --- | --- | --- |
@@ -359,16 +343,16 @@ These exercises run in isolated, authorized lab environments.
 | Introducción a Linux | Hack4u | Course |
 | Personalización de Linux | Hack4u | Course |
 
-<img src="assets/divider.svg" alt="" width="100%" height="56">
+<img src="assets/divider.svg" alt="" width="100%" height="28">
 
 </details>
-
-<br>
 
 <p><img src="assets/cert4.svg" width="100%" alt="Software Development"></p>
 
 <details>
 <summary><strong>View Software Development Credentials</strong></summary>
+
+<br>
 
 | Credential or Activity | Issuer | Type |
 | --- | --- | --- |
@@ -378,7 +362,7 @@ These exercises run in isolated, authorized lab environments.
 | GitHub para programadores | LinkedIn Learning | Course |
 | Aprende SCRUM | LinkedIn Learning & PMI | Course |
 
-<img src="assets/divider.svg" alt="" width="100%" height="56">
+<img src="assets/divider.svg" alt="" width="100%" height="28">
 
 </details>
 
