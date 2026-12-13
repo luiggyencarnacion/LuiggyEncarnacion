@@ -1,8 +1,8 @@
-<img width="100%" src="assets/header.svg" alt="Luiggy Encarnación — Information Security Technologist">
+<img src="assets/header.svg" width="100%" alt="Luiggy Encarnación — Information Security Technologist">
 
 <p align="center">
-  <b>Networking · System Hardening · Pentesting · Security Monitoring · Cloud Infrastructure</b><br>
-  <sub>ITLA &nbsp; / &nbsp; 2025–2027 &nbsp; · &nbsp; Santo Domingo, Dominican Republic 🇩🇴</sub>
+  <strong>Networking · System Hardening · Pentesting · Security Monitoring · Cloud Infrastructure</strong><br>
+  <sub>Santo Domingo, Dominican Republic 🇩🇴</sub>
 </p>
 
 <p align="center">
@@ -12,139 +12,322 @@
 </p>
 
 <p align="center">
-  <a href="#about-me"><img src="assets/nav0.svg" width="24%" alt="About Me"></a>
-  <a href="#skillset"><img src="assets/nav1.svg" width="24%" alt="Skillset"></a>
-  <a href="#stack"><img src="assets/nav2.svg" width="24%" alt="Stack"></a>
-  <a href="#credentials"><img src="assets/nav3.svg" width="24%" alt="Credentials"></a>
+  <a href="#about-me"><img src="assets/nav0.svg" width="32%" alt="About Me"></a>
+  <a href="#interests"><img src="assets/nav1.svg" width="32%" alt="Interests"></a>
+  <a href="#skills"><img src="assets/nav2.svg" width="32%" alt="Skills"></a>
+  <br>
+  <a href="#labs"><img src="assets/nav3.svg" width="32%" alt="Labs"></a>
+  <a href="#credentials"><img src="assets/nav5.svg" width="32%" alt="Credentials"></a>
 </p>
+
+<br>
 
 ## About Me
 
-Hi, I'm **Luiggy Encarnación**. I study Information Security (*Tecnólogo en Seguridad Informática*) at **Instituto Tecnológico de Las Américas (ITLA)** and hold the **ISC2 Certified in Cybersecurity (CC)** credential.
+Hi, I'm **Luiggy Encarnación**. I build networks, test their defenses and write Python tools to investigate what happened. I study Information Security (*Tecnólogo en Seguridad Informática*) at **Instituto Tecnológico de Las Américas (ITLA)**, 2025–2027.
 
-I like following a connection from end to end. Which route did it take? Which firewall rule let it through? What did the server log? I build and document hands-on labs to answer those questions, then share walkthroughs in Spanish on YouTube.
+I like following a connection from end to end. Which route did it take? Which firewall rule let it through? What did the server log? I document my labs and share walkthroughs in Spanish on YouTube.
 
-## Skillset
+**Languages** · Spanish · English (B2)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<br>
 
-### Networking &amp; Security
+## Interests
 
-I configure and troubleshoot Cisco networks using TCP/IP, VTP, VLANs and OSPF. I also set up VPNs and administer FortiGate firewalls.
+| 🛡️ Security | ☁️ Infrastructure & Automation |
+| --- | --- |
+| 🎯 Penetration testing and CTFs | 🌐 Network design and segmentation |
+| 🔎 Web application security | 🔑 Identity and access management |
+| 📡 Threat detection and SOC operations | 🧩 Cloud security and DevSecOps |
+| 🐍 Python for offensive security | ⚙️ Scripting and container security |
 
-</td>
-<td width="50%" valign="top">
+<br>
 
-### Pentesting
+## Skills
 
-I use Kali Linux to solve CTF challenges, test web applications and practice Linux and Windows exploitation in controlled labs.
+<ul>
+  <li>
+    <p><strong>Networking &amp; firewalls</strong> · I configure Cisco networks and FortiGate firewalls, build IPsec VPNs in GNS3 and trace traffic with Wireshark.</p>
+    <p>
+      <img alt="Cisco IOS" src="https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=for-the-badge&amp;logo=cisco&amp;logoColor=white">
+      <img alt="FortiGate" src="https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&amp;logo=fortinet&amp;logoColor=white">
+      <img alt="VPN" src="https://img.shields.io/badge/VPN-4B0082?style=for-the-badge&amp;logo=wireguard&amp;logoColor=white">
+      <img alt="GNS3" src="https://img.shields.io/badge/GNS3-000000?style=for-the-badge">
+      <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white">
+    </p>
+    <br>
+  </li>
+  <li>
+    <p><strong>Systems &amp; identity</strong> · I administer and harden Windows Server and Linux systems and manage access through Active Directory.</p>
+    <p>
+      <img alt="Windows Server" src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge">
+      <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black">
+      <img alt="Active Directory" src="https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge">
+    </p>
+    <br>
+  </li>
+  <li>
+    <p><strong>Offensive security</strong> · I write Python scripts for authorized network testing and use Kali Linux and OWASP ZAP in web security labs and CTFs.</p>
+    <p>
+      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+      <img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white">
+      <img alt="OWASP ZAP" src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&amp;logo=owasp&amp;logoColor=white">
+    </p>
+    <br>
+  </li>
+  <li>
+    <p><strong>Security monitoring</strong> · I investigate security events in Wazuh, track service health with Zabbix and use Python to correlate SIEM logs.</p>
+    <p>
+      <img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge">
+      <img alt="Zabbix" src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge">
+    </p>
+    <br>
+  </li>
+  <li>
+    <p><strong>Cloud &amp; virtualization</strong> · I work with AWS, Azure and DigitalOcean and run virtual machines on VMware and Proxmox.</p>
+    <p>
+      <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge">
+      <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge">
+      <img alt="DigitalOcean" src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&amp;logo=digitalocean&amp;logoColor=white">
+      <img alt="VMware" src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&amp;logo=vmware&amp;logoColor=white">
+      <img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&amp;logo=proxmox&amp;logoColor=white">
+    </p>
+    <br>
+  </li>
+  <li>
+    <p><strong>Automation &amp; tooling</strong> · I automate routine tasks with Bash and PowerShell, track changes with Git and use Docker to reproduce lab environments.</p>
+    <p>
+      <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white">
+      <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge">
+      <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white">
+      <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
+    </p>
+  </li>
+</ul>
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+<br>
 
-### Security Monitoring
+## Labs
 
-I use Wazuh to review security events and monitor access. I use Zabbix to track system health and service availability.
+Open a topic to explore the repositories. Video walkthroughs are in Spanish.
 
-</td>
-<td valign="top">
-
-### Systems &amp; Cloud
-
-I administer and harden Windows Server and Linux systems across AWS, Azure, DigitalOcean, VMware and Proxmox.
-
-</td>
-</tr>
-</table>
-
-## Stack
+<details>
+<summary><img src="assets/lab1.svg" width="94%" alt="Networking &amp; Security"></summary>
 
 <p align="center">
-  <img alt="Cisco IOS" src="https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=for-the-badge&amp;logo=cisco&amp;logoColor=white">
   <img alt="FortiGate" src="https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&amp;logo=fortinet&amp;logoColor=white">
+  <img alt="Cisco IOS" src="https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=for-the-badge&amp;logo=cisco&amp;logoColor=white">
   <img alt="VPN" src="https://img.shields.io/badge/VPN-4B0082?style=for-the-badge&amp;logo=wireguard&amp;logoColor=white">
   <img alt="GNS3" src="https://img.shields.io/badge/GNS3-000000?style=for-the-badge">
-</p>
-
-<p align="center">
-  <img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white">
-  <img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge">
-  <img alt="Zabbix" src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge">
   <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white">
 </p>
 
-<p align="center">
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge">
-  <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge">
-  <img alt="DigitalOcean" src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&amp;logo=digitalocean&amp;logoColor=white">
-  <img alt="VMware" src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&amp;logo=vmware&amp;logoColor=white">
-  <img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&amp;logo=proxmox&amp;logoColor=white">
-</p>
+**Firewalls & Remote Access**
+
+| Repository | Focus | Video |
+| --- | --- | :---: |
+| [FortiGate firewall](https://github.com/luiggyencarnacion/FortiGate-Firewall-Security) | Segmentation, NAT and web filtering | <a href="https://youtu.be/mtmDt8vc2Wo"><img src="assets/youtube.svg" width="24" alt="Watch FortiGate firewall on YouTube" title="Watch in Spanish"></a> |
+| [FortiGate site-to-site VPN](https://github.com/luiggyencarnacion/FortiGate-Site-to-Site) | Routing and firewall policies across an IKEv2 tunnel | <a href="https://youtu.be/ROcTF2zv1cM"><img src="assets/youtube.svg" width="24" alt="Watch FortiGate site-to-site VPN on YouTube" title="Watch in Spanish"></a> |
+| [FortiGate client VPN](https://github.com/luiggyencarnacion/FortiGate-Client-to-Site) | Remote access to an internal network | <a href="https://youtu.be/yDqED0LhKa4"><img src="assets/youtube.svg" width="24" alt="Watch FortiGate client VPN on YouTube" title="Watch on YouTube"></a> |
+| [L2TP over IPsec](https://github.com/luiggyencarnacion/L2TP---IPSec-Client-to-Site-IKEv1) | Legacy remote access with IKEv1 | <a href="https://youtu.be/6oi4B4AzYZI"><img src="assets/youtube.svg" width="24" alt="Watch L2TP over IPsec on YouTube" title="Watch on YouTube"></a> |
+
+**Cisco VPNs · IKEv2**
+
+| Repository | Focus | Video |
+| --- | --- | :---: |
+| [Policy-based IPsec](https://github.com/luiggyencarnacion/IPSec-Policy-Based-IKEv2) | Traffic selection by policy | <a href="https://youtu.be/FGBrDfl0l4M"><img src="assets/youtube.svg" width="24" alt="Watch Policy-based IPsec on YouTube" title="Watch on YouTube"></a> |
+| [Route-based IPsec](https://github.com/luiggyencarnacion/IPSec-Route-Based-IKEv2) | Routing through a virtual tunnel interface | <a href="https://youtu.be/XTL4xfhdLcM"><img src="assets/youtube.svg" width="24" alt="Watch Route-based IPsec on YouTube" title="Watch on YouTube"></a> |
+| [GRE over IPsec](https://github.com/luiggyencarnacion/GRE-over-IPSec-IKEV2) | GRE encapsulation and IPsec protection | <a href="https://youtu.be/6pmo41XjzEM"><img src="assets/youtube.svg" width="24" alt="Watch GRE over IPsec on YouTube" title="Watch on YouTube"></a> |
+| [DMVPN Phase 3](https://github.com/luiggyencarnacion/DMVPN-Phase-3-IKEv2) | Dynamic paths between spokes | <a href="https://youtu.be/EZiGpsJHa4I"><img src="assets/youtube.svg" width="24" alt="Watch DMVPN Phase 3 on YouTube" title="Watch on YouTube"></a> |
+
+**Cisco VPNs · Legacy IKEv1**
+
+| Repository | Focus | Video |
+| --- | --- | :---: |
+| [Policy-based IPsec](https://github.com/luiggyencarnacion/IPSec-Policy-Based-IKEv1) | Policy selection with IKEv1 | <a href="https://youtu.be/NTHj-D605u0"><img src="assets/youtube.svg" width="24" alt="Watch Policy-based IPsec on YouTube" title="Watch on YouTube"></a> |
+| [Route-based IPsec](https://github.com/luiggyencarnacion/IPSec-Route-Based-IKEv1) | Virtual tunnel routing with IKEv1 | <a href="https://youtu.be/zqoZuOrbyUs"><img src="assets/youtube.svg" width="24" alt="Watch Route-based IPsec on YouTube" title="Watch on YouTube"></a> |
+| [GRE over IPsec](https://github.com/luiggyencarnacion/GRE-over-IPSec-IKEV1) | GRE and legacy tunnel negotiation | <a href="https://youtu.be/YI3SoW0QTUQ"><img src="assets/youtube.svg" width="24" alt="Watch GRE over IPsec on YouTube" title="Watch on YouTube"></a> |
+| [DMVPN Phase 2](https://github.com/luiggyencarnacion/DMVPN-Phase-2-IKEv1) | Direct spoke-to-spoke connectivity | <a href="https://youtu.be/nbtdNV7OZ1s"><img src="assets/youtube.svg" width="24" alt="Watch DMVPN Phase 2 on YouTube" title="Watch on YouTube"></a> |
+
+<img src="assets/divider.svg" alt="" width="100%" height="56">
+
+</details>
+
+<details>
+<summary><img src="assets/lab2.svg" width="94%" alt="Systems Administration &amp; Security"></summary>
 
 <p align="center">
   <img alt="Windows Server" src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
+  <img alt="Active Directory" src="https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge">
+  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge">
 </p>
+
+| Repository | Focus | Video |
+| --- | --- | :---: |
+| [RemoteApp & RADIUS](https://github.com/luiggyencarnacion/RDS-RemoteApp-NPS-RADIUS-AAA) | Active Directory, application publishing and Cisco access through NPS | <a href="https://youtu.be/NWTpXmRnB28"><img src="assets/youtube.svg" width="24" alt="Watch RemoteApp &amp; RADIUS on YouTube" title="Watch in Spanish"></a> |
+
+<img src="assets/divider.svg" alt="" width="100%" height="56">
+
+</details>
+
+<details>
+<summary><img src="assets/lab3.svg" width="94%" alt="Blue Team &amp; SOC"></summary>
 
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+</p>
+
+| Repository | Focus | Video |
+| --- | --- | :---: |
+| [SOC L2 SIEM Analyzer](https://github.com/luiggyencarnacion/SOC-L2-SIEM-Analyzer) | Python, YAML rules, incident correlation and PDF reports | — |
+
+<img src="assets/divider.svg" alt="" width="100%" height="56">
+
+</details>
+
+<details>
+<summary><img src="assets/lab4.svg" width="94%" alt="Offensive Security"></summary>
+
+<p align="center">
+  <img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
   <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white">
+  <img alt="Cisco IOS" src="https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=for-the-badge&amp;logo=cisco&amp;logoColor=white">
+  <img alt="GNS3" src="https://img.shields.io/badge/GNS3-000000?style=for-the-badge">
+  <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white">
 </p>
 
-## Credentials
+These exercises run in isolated, authorized lab environments.
 
-<p align="center">
-  <img alt="ISC2 Certified in Cybersecurity (CC)" src="https://img.shields.io/badge/ISC2-Certified_in_Cybersecurity_%28CC%29-007E53?style=for-the-badge&amp;labelColor=003B32">
-</p>
+**Switching**
 
-<p align="center">
-  <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly"><img src="https://images.credly.com/images/70d71df5-f3dc-4380-9b9d-f22513a70417/CCNAITN__1_.png" width="12%" alt="CCNA Introduction to Networks" title="CCNA Introduction to Networks"></a>
-  <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly"><img src="https://images.credly.com/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png" width="12%" alt="CCNA Switching, Routing, and Wireless Essentials" title="CCNA Switching, Routing, and Wireless Essentials"></a>
-  <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly"><img src="https://images.credly.com/images/f25ec9d4-c59d-49b9-944a-f160012e81cd/image.png" width="12%" alt="Linux Unhatched" title="Linux Unhatched"></a>
-  <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly"><img src="https://images.credly.com/images/7b08cc0e-064b-407d-b70e-323509c3e474/blob" width="12%" alt="AWS Educate Compute" title="AWS Educate Compute"></a>
-  <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly"><img src="https://images.credly.com/images/f5095707-7683-4886-940c-3e8e4a2085ca/blob" width="12%" alt="AWS Educate Networking" title="AWS Educate Networking"></a>
-  <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly"><img src="https://images.credly.com/images/3b1b42e6-dfc2-492b-90df-8058096cb93d/blob" width="12%" alt="AWS Educate Storage" title="AWS Educate Storage"></a>
-  <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly"><img src="https://images.credly.com/images/8f006312-3154-45bf-a845-4a043641e83c/blob" width="12%" alt="AWS Partner Technical Accredited" title="AWS Partner Technical Accredited"></a>
-</p>
+| Repository | Focus | Video |
+| --- | --- | :---: |
+| [DTP and VLAN hopping](https://github.com/luiggyencarnacion/DTP-VLAN-Hopping-Attack) | Trunk negotiation and VLAN isolation | <a href="https://youtu.be/ZccZ5Z78rd8"><img src="assets/youtube.svg" width="24" alt="Watch DTP and VLAN hopping on YouTube" title="Watch on YouTube"></a> |
+| [VTP](https://github.com/luiggyencarnacion/VTP-Attack) | VLAN database integrity | <a href="https://youtu.be/olk5iscsRW8"><img src="assets/youtube.svg" width="24" alt="Watch VTP on YouTube" title="Watch on YouTube"></a> |
+| [STP root election](https://github.com/luiggyencarnacion/STP-Claim-Root-Attack) | Changes in the switching topology | <a href="https://youtu.be/ve_pClKvqqo"><img src="assets/youtube.svg" width="24" alt="Watch STP root election on YouTube" title="Watch on YouTube"></a> |
+| [MAC flooding](https://github.com/luiggyencarnacion/MAC-Flooding-Attack) | Switch forwarding behavior | <a href="https://youtu.be/CuJQ9trv9tU"><img src="assets/youtube.svg" width="24" alt="Watch MAC flooding on YouTube" title="Watch on YouTube"></a> |
+| [CDP](https://github.com/luiggyencarnacion/CDP-DoS-Attack) | Protocol availability in a lab network | <a href="https://youtu.be/iSnmOQYDf_E"><img src="assets/youtube.svg" width="24" alt="Watch CDP on YouTube" title="Watch on YouTube"></a> |
 
-<p align="center"><a href="https://www.credly.com/users/luiggyencarnacion/badges/credly">View my Cisco and AWS badges on Credly ↗</a></p>
+**LAN services**
 
-<details>
-<summary><strong>🛡️ Security Operations &amp; Pentesting</strong></summary>
+| Repository | Focus | Video |
+| --- | --- | :---: |
+| [ARP](https://github.com/luiggyencarnacion/ARP-MitM-Attack) | Address resolution and traffic integrity | <a href="https://youtu.be/TzIkY6gyWcc"><img src="assets/youtube.svg" width="24" alt="Watch ARP on YouTube" title="Watch on YouTube"></a> |
+| [DHCP spoofing](https://github.com/luiggyencarnacion/DHCP-Spoofing-Attack) | Trust in network configuration | <a href="https://youtu.be/JUfHl5T-SHE"><img src="assets/youtube.svg" width="24" alt="Watch DHCP spoofing on YouTube" title="Watch on YouTube"></a> |
+| [DHCP starvation](https://github.com/luiggyencarnacion/DHCP-Starvation-Attack) | Address pool availability | <a href="https://youtu.be/wa2fMp5PDNQ"><img src="assets/youtube.svg" width="24" alt="Watch DHCP starvation on YouTube" title="Watch on YouTube"></a> |
+| [DNS spoofing](https://github.com/luiggyencarnacion/DNS-Spoofing-Attack) | Name resolution and DNS response integrity | <a href="https://youtu.be/UX69aV284iA"><img src="assets/youtube.svg" width="24" alt="Watch DNS spoofing on YouTube" title="Watch on YouTube"></a> |
 
-- **Comunidad DOJO & WoSEC Panamá** · Level 2 SOC Analyst Bootcamp
-- **Hack4u** · Offensive Python, Introduction to Linux and Linux Customization
-- **HackConRD 2026** · Workshops on web security, Active Directory and RFID
-- **CertiProf** · Cybersecurity Awareness (CAPC)
+<img src="assets/divider.svg" alt="" width="100%" height="56">
 
 </details>
 
 <details>
-<summary><strong>☁️ Cloud &amp; Infrastructure</strong></summary>
+<summary><img src="assets/lab5.svg" width="94%" alt="Cloud &amp; DevSecOps"></summary>
 
-- **CertiPlus** · Cloud Architect Certification Associate
-- **INDOTEL · Talento Digital** · Intermediate and Advanced Cloud Computing
-- **AWS** · Cloud Practitioner Essentials and Technical Essentials
-- **AWS Partner** · Technical and Sales Accreditations
-- **ITLA** · Windows Server Administration
+<p align="center"><em>Coming soon</em></p>
 
-</details>
+<!-- Replace the line above with this table when the first lab is published.
 
-<details>
-<summary><strong>💻 Software Development &amp; Languages</strong></summary>
+| Repository | Focus | Video |
+| --- | --- | :---: |
+| [Lab title](https://github.com/luiggyencarnacion/REPO_NAME) | Short description | — |
 
-- **Technical diploma** · Computer Application Development and Administration
-- **Cisco** · C++ Essentials 1
-- **MESCyT** · English Immersion Program for Competitiveness
+-->
+
+<img src="assets/divider.svg" alt="" width="100%" height="56">
 
 </details>
 
 <br>
 
-<img src="assets/footer.svg" width="100%" alt="Santo Domingo, Dominican Republic">
+## Credentials
+
+<h3 align="center">Certifications &amp; Digital Badges</h3>
+
+<!-- ISC2_CC_URL: Wrap the following image in an anchor when your personal verification URL is available. -->
+<p align="center">
+  <img src="assets/isc2-cc.svg" width="12%" alt="ISC2 Certified in Cybersecurity (CC)" title="ISC2 Certified in Cybersecurity (CC)">
+  <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly"><img src="https://images.credly.com/images/5a388f8e-891a-48dc-9c01-dfa04ced241a/blob" width="12%" alt="CertiProf Cybersecurity Awareness Learner 2025" title="CertiProf Cybersecurity Awareness Learner 2025"></a>
+  <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly"><img src="https://images.credly.com/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png" width="12%" alt="CCNA Switching, Routing, and Wireless Essentials" title="CCNA Switching, Routing, and Wireless Essentials"></a>
+  <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly"><img src="https://images.credly.com/images/70d71df5-f3dc-4380-9b9d-f22513a70417/CCNAITN__1_.png" width="12%" alt="CCNA Introduction to Networks" title="CCNA Introduction to Networks"></a>
+  <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly"><img src="https://images.credly.com/images/8f006312-3154-45bf-a845-4a043641e83c/blob" width="12%" alt="AWS Partner Technical Accredited" title="AWS Partner Technical Accredited"></a>
+  <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly"><img src="https://images.credly.com/images/f5095707-7683-4886-940c-3e8e4a2085ca/blob" width="12%" alt="AWS Educate Networking" title="AWS Educate Networking"></a>
+  <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly"><img src="https://images.credly.com/images/7b08cc0e-064b-407d-b70e-323509c3e474/blob" width="12%" alt="AWS Educate Compute" title="AWS Educate Compute"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly">View my public badges on Credly ↗</a>
+</p>
+
+<br>
+
+### Education & Professional Development
+
+<details>
+<summary><img src="assets/cert1.svg" width="94%" alt="Cybersecurity"></summary>
+
+| Credential or Activity | Issuer | Type |
+| --- | --- | --- |
+| SOC Analyst Level 2 Bootcamp | Comunidad DOJO & WoSEC Panamá | Bootcamp |
+| Python Ofensivo | Hack4u | Course |
+| Hacking con Kali Linux | ITLA | Course |
+| Introduction to Cybersecurity | Cisco | Course |
+| Cybersecurity Awareness (CAPC) | CertiProf | Certification |
+| Web Hacking | HackConRD 2026 | Workshop |
+| IA CyberDefence | HackConRD 2026 | Workshop |
+| Tu ID, Nuestro ID, Ataques RFID | HackConRD 2025 | Workshop |
+| Atacando & Defendiendo AD | HackConRD 2025 | Workshop |
+
+<img src="assets/divider.svg" alt="" width="100%" height="56">
+
+</details>
+
+<details>
+<summary><img src="assets/cert2.svg" width="94%" alt="Cloud &amp; Infrastructure"></summary>
+
+| Credential or Activity | Issuer | Type |
+| --- | --- | --- |
+| Cloud Architect Certification Associate | CertiPlus | Certificate |
+| Nube Avanzado | Talento Digital, INDOTEL | Course |
+| AWS Technical Essentials | AWS | Course |
+| AWS Cloud Practitioner Essentials | AWS | Course |
+| AWS Educate Getting Started with Storage | AWS | Training Badge |
+
+<img src="assets/divider.svg" alt="" width="100%" height="56">
+
+</details>
+
+<details>
+<summary><img src="assets/cert3.svg" width="94%" alt="Networking &amp; Systems"></summary>
+
+| Credential or Activity | Issuer | Type |
+| --- | --- | --- |
+| Systems Administration Fundamentals | Microsoft & LinkedIn | Course |
+| Windows Server Administration | ITLA | Course |
+| Linux Unhatched | Cisco | Course |
+| Introducción a Linux | Hack4u | Course |
+| Personalización de Linux | Hack4u | Course |
+
+<img src="assets/divider.svg" alt="" width="100%" height="56">
+
+</details>
+
+<details>
+<summary><img src="assets/cert4.svg" width="94%" alt="Software Development"></summary>
+
+| Credential or Activity | Issuer | Type |
+| --- | --- | --- |
+| Computer Application Development and Administration | MINERD | Technical Diploma |
+| C++ Essentials 1 | Cisco | Course |
+| Fundamentos del desarrollo web | LinkedIn Learning | Course |
+| GitHub para programadores | LinkedIn Learning | Course |
+| Aprende SCRUM | LinkedIn Learning & PMI | Course |
+
+<img src="assets/divider.svg" alt="" width="100%" height="56">
+
+</details>
+
+<br>
+
+<img src="assets/footer.gif" width="100%" alt="session closed">

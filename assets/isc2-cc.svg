@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="340" viewBox="0 0 340 340">
+  <title>ISC2 Certified in Cybersecurity (CC)</title>
+  <path d="M23 76a43 43 0 0 1 43-43h182a43 43 0 0 1 43 43v188a43 43 0 0 1-43 43H66a43 43 0 0 1-43-43Z" fill="#fff"/>
+  <path d="M301 181V76a53 53 0 0 0-53-53H66a53 53 0 0 0-53 53v188a53 53 0 0 0 53 53h100" fill="none" stroke="#89c4c6" stroke-width="23"/>
+  <path d="M301 204v60a53 53 0 0 1-53 53h-59" fill="none" stroke="#99c438" stroke-width="23"/>
+  <circle cx="294" cy="84" r="46" fill="#201e1e"/>
+  <g text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">
+    <text x="294" y="96" fill="white" font-size="34" letter-spacing="-1.2">ISC2</text>
+    <text x="157" y="195" fill="#070b10" font-weight="bold" font-size="72" letter-spacing="-3">CC</text>
+    <text x="225" y="195" font-size="14" font-weight="bold">SM</text>
+  </g>
+</svg>

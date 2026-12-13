@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 58" width="280" height="58">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 308 64" width="308" height="64">
 <defs>
 <linearGradient id="a"><stop stop-color="#46dfff"/><stop offset=".48" stop-color="#4c82ff"/><stop offset="1" stop-color="#bc74ff"/></linearGradient>
 <linearGradient id="b" x2="1" y2=".45"><stop stop-color="#051730"/><stop offset=".55" stop-color="#10153c"/><stop offset="1" stop-color="#301557"/></linearGradient>
 <pattern id="p" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9acaff" opacity=".18"/></pattern>
 </defs>
 <rect width="100%" height="100%" fill="url(#b)" rx="14"/><rect width="100%" height="100%" fill="url(#p)" rx="14"/>
-<g font-family="DejaVu Sans Mono, monospace" fill="#eff7ff"><path d="M16 56 H264" stroke="#a39aff" stroke-width="3"/><text x="22" y="36" font-size="19" fill="#a39aff">03</text><text x="69" y="36" font-size="21" font-weight="bold">STACK</text></g></svg>
+<g font-family="DejaVu Sans Mono, monospace" fill="#eff7ff"><path transform="translate(39 32)" d="M-10 -9 L-19 0 L-10 9 M10 -9 L19 0 L10 9 M4 -15 L-4 15" stroke="#969eff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/><text x="75" y="40" font-size="24" font-weight="bold">SKILLS</text><path d="M12 62 H296" stroke="#969eff" stroke-width="3"/></g></svg>

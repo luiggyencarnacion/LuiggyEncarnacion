@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 64" width="960" height="64">
+<defs>
+<linearGradient id="a"><stop stop-color="#46dfff"/><stop offset=".48" stop-color="#4c82ff"/><stop offset="1" stop-color="#bc74ff"/></linearGradient>
+<linearGradient id="b" x2="1" y2=".45"><stop stop-color="#051730"/><stop offset=".55" stop-color="#10153c"/><stop offset="1" stop-color="#301557"/></linearGradient>
+<pattern id="p" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9acaff" opacity=".18"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="url(#b)" rx="14"/><rect width="100%" height="100%" fill="url(#p)" rx="14"/>
+<g font-family="DejaVu Sans Mono, monospace" fill="#eff7ff"><path transform="translate(39 32)" d="M0 -17 L15 -11 V0 Q15 11 0 18 Q-15 11 -15 0 V-11Z M-7 0 L-2 5 L8 -6" stroke="#969eff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/><text x="85" y="41" font-size="25" fill="#969eff">03 /</text><text x="172" y="41" font-size="26" font-weight="bold">Blue Team &amp; SOC</text><path d="M740 45 H800 L826 19 H960 M827 44 H874 L891 27 H960" fill="none" stroke="#969eff" stroke-width="2" opacity=".6"/><circle cx="740" cy="45" r="4" fill="#969eff"/></g></svg>
