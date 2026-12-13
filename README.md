@@ -45,65 +45,79 @@ I like following a connection from end to end. Which route did it take? Which fi
 
 ## Skills
 
-<ul>
-  <li>
-    <p><strong>Networking &amp; firewalls</strong> · I configure Cisco networks and FortiGate firewalls, build IPsec VPNs in GNS3 and trace traffic with Wireshark.</p>
-    <p>
-      <img alt="Cisco IOS" src="https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=for-the-badge&amp;logo=cisco&amp;logoColor=white">
-      <img alt="FortiGate" src="https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&amp;logo=fortinet&amp;logoColor=white">
-      <img alt="VPN" src="https://img.shields.io/badge/VPN-4B0082?style=for-the-badge&amp;logo=wireguard&amp;logoColor=white">
-      <img alt="GNS3" src="https://img.shields.io/badge/GNS3-000000?style=for-the-badge">
-      <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white">
-    </p>
-    <br>
-  </li>
-  <li>
-    <p><strong>Systems &amp; identity</strong> · I administer and harden Windows Server and Linux systems and manage access through Active Directory.</p>
-    <p>
-      <img alt="Windows Server" src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge">
-      <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black">
-      <img alt="Active Directory" src="https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge">
-    </p>
-    <br>
-  </li>
-  <li>
-    <p><strong>Offensive security</strong> · I write Python scripts for authorized network testing and use Kali Linux and OWASP ZAP in web security labs and CTFs.</p>
-    <p>
-      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
-      <img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white">
-      <img alt="OWASP ZAP" src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&amp;logo=owasp&amp;logoColor=white">
-    </p>
-    <br>
-  </li>
-  <li>
-    <p><strong>Security monitoring</strong> · I investigate security events in Wazuh, track service health with Zabbix and use Python to correlate SIEM logs.</p>
-    <p>
-      <img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge">
-      <img alt="Zabbix" src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge">
-    </p>
-    <br>
-  </li>
-  <li>
-    <p><strong>Cloud &amp; virtualization</strong> · I work with AWS, Azure and DigitalOcean and run virtual machines on VMware and Proxmox.</p>
-    <p>
-      <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge">
-      <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge">
-      <img alt="DigitalOcean" src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&amp;logo=digitalocean&amp;logoColor=white">
-      <img alt="VMware" src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&amp;logo=vmware&amp;logoColor=white">
-      <img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&amp;logo=proxmox&amp;logoColor=white">
-    </p>
-    <br>
-  </li>
-  <li>
-    <p><strong>Automation &amp; tooling</strong> · I automate routine tasks with Bash and PowerShell, track changes with Git and use Docker to reproduce lab environments.</p>
-    <p>
-      <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white">
-      <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge">
-      <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white">
-      <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
-    </p>
-  </li>
-</ul>
+<p><img src="assets/skill-networking.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Networking &amp; Firewalls</strong></p>
+
+I configure Cisco networks and FortiGate firewalls, build IPsec VPNs in GNS3 and trace traffic with Wireshark.
+
+<p>
+<img alt="Cisco IOS" src="https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=for-the-badge&amp;logo=cisco&amp;logoColor=white">
+<img alt="FortiGate" src="https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&amp;logo=fortinet&amp;logoColor=white">
+<img alt="VPN" src="https://img.shields.io/badge/VPN-4B0082?style=for-the-badge&amp;logo=wireguard&amp;logoColor=white">
+<img alt="GNS3" src="https://img.shields.io/badge/GNS3-000000?style=for-the-badge">
+<img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white">
+</p>
+
+<br>
+
+<p><img src="assets/skill-systems.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Systems &amp; Identity</strong></p>
+
+I administer and harden Windows Server and Linux systems and manage access through Active Directory.
+
+<p>
+<img alt="Windows Server" src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge">
+<img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black">
+<img alt="Active Directory" src="https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge">
+</p>
+
+<br>
+
+<p><img src="assets/skill-offensive.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Offensive Security</strong></p>
+
+I write Python scripts for authorized network testing and use Kali Linux and OWASP ZAP in web security labs and CTFs.
+
+<p>
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+<img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white">
+<img alt="OWASP ZAP" src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&amp;logo=owasp&amp;logoColor=white">
+</p>
+
+<br>
+
+<p><img src="assets/skill-security.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Security Monitoring</strong></p>
+
+I investigate security events in Wazuh, track service health with Zabbix and use Python to correlate SIEM logs.
+
+<p>
+<img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge">
+<img alt="Zabbix" src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge">
+</p>
+
+<br>
+
+<p><img src="assets/skill-cloud.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Cloud &amp; Virtualization</strong></p>
+
+I work with AWS, Azure and DigitalOcean and run virtual machines on VMware and Proxmox.
+
+<p>
+<img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge">
+<img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge">
+<img alt="DigitalOcean" src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&amp;logo=digitalocean&amp;logoColor=white">
+<img alt="VMware" src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&amp;logo=vmware&amp;logoColor=white">
+<img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&amp;logo=proxmox&amp;logoColor=white">
+</p>
+
+<br>
+
+<p><img src="assets/skill-automation.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<strong>Automation &amp; Tooling</strong></p>
+
+I automate routine tasks with Bash and PowerShell, track changes with Git and use Docker to reproduce lab environments.
+
+<p>
+<img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white">
+<img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge">
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
+</p>
 
 <br>
 
@@ -155,6 +169,8 @@ Select ▶ below a banner to explore the labs. Video walkthroughs are in Spanish
 
 </details>
 
+<br>
+
 <p><img src="assets/lab2.svg" width="100%" alt="Systems Administration &amp; Security"></p>
 
 <details>
@@ -174,6 +190,8 @@ Select ▶ below a banner to explore the labs. Video walkthroughs are in Spanish
 
 </details>
 
+<br>
+
 <p><img src="assets/lab3.svg" width="100%" alt="Blue Team &amp; SOC"></p>
 
 <details>
@@ -190,6 +208,8 @@ Select ▶ below a banner to explore the labs. Video walkthroughs are in Spanish
 <img src="assets/divider.svg" alt="" width="100%" height="56">
 
 </details>
+
+<br>
 
 <p><img src="assets/lab4.svg" width="100%" alt="Offensive Security"></p>
 
@@ -229,6 +249,8 @@ These exercises run in isolated, authorized lab environments.
 <img src="assets/divider.svg" alt="" width="100%" height="56">
 
 </details>
+
+<br>
 
 <p><img src="assets/lab5.svg" width="100%" alt="Cloud &amp; DevSecOps"></p>
 
@@ -295,6 +317,8 @@ These exercises run in isolated, authorized lab environments.
 
 </details>
 
+<br>
+
 <p><img src="assets/cert2.svg" width="100%" alt="Cloud &amp; Infrastructure"></p>
 
 <details>
@@ -312,6 +336,8 @@ These exercises run in isolated, authorized lab environments.
 
 </details>
 
+<br>
+
 <p><img src="assets/cert3.svg" width="100%" alt="Networking &amp; Systems"></p>
 
 <details>
@@ -328,6 +354,8 @@ These exercises run in isolated, authorized lab environments.
 <img src="assets/divider.svg" alt="" width="100%" height="56">
 
 </details>
+
+<br>
 
 <p><img src="assets/cert4.svg" width="100%" alt="Software Development"></p>
 

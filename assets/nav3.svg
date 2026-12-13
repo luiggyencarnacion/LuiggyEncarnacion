@@ -5,4 +5,4 @@
 <pattern id="p" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9acaff" opacity=".18"/></pattern>
 </defs>
 <rect width="100%" height="100%" fill="url(#b)" rx="14"/><rect width="100%" height="100%" fill="url(#p)" rx="14"/>
-<g font-family="DejaVu Sans Mono, monospace" fill="#eff7ff"><path transform="translate(39 32)" d="M-16 -15 H16 V15 H-16Z M-10 -6 L-4 0 L-10 6 M1 6 H10" stroke="#ab8aff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/><text x="75" y="40" font-size="24" font-weight="bold">LABS</text><path d="M12 62 H296" stroke="#ab8aff" stroke-width="3"/></g></svg>
+<g font-family="DejaVu Sans Mono, monospace" fill="#eff7ff"><path transform="translate(39 32)" d="M-8 -17H8M-5 -17V-5L-16 12Q-18 17 -12 17H12Q18 17 16 12L5 -5V-17M-9 2Q-5 -1 0 2T9 2M-4 9h.4M5 11h.4" stroke="#ab8aff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/><text x="75" y="40" font-size="24" font-weight="bold">LABS</text><path d="M12 62 H296" stroke="#ab8aff" stroke-width="3"/></g></svg>
