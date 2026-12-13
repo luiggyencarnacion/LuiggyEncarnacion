@@ -282,6 +282,8 @@ These exercises run in isolated, authorized lab environments.
   <a href="https://www.credly.com/users/luiggyencarnacion/badges/credly">View my public badges on Credly ↗</a>
 </p>
 
+<br>
+
 ### Education & Professional Development
 
 <br>
