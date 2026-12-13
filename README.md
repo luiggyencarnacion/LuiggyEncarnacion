@@ -123,12 +123,14 @@ I automate routine tasks with Bash and PowerShell, track changes with Git and us
 
 ## Labs
 
-Select ▶ below a banner to explore the labs. Video walkthroughs are in Spanish.
+Open a topic to explore the repositories. Video walkthroughs are in Spanish.
 
 <p><img src="assets/lab1.svg" width="100%" alt="Networking &amp; Security"></p>
 
 <details>
 <summary><strong>View Networking &amp; Security Labs</strong></summary>
+
+<br>
 
 <p align="center">
   <img alt="FortiGate" src="https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&amp;logo=fortinet&amp;logoColor=white">
@@ -138,32 +140,26 @@ Select ▶ below a banner to explore the labs. Video walkthroughs are in Spanish
   <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white">
 </p>
 
-**Firewalls & Remote Access**
-
-| Repository | Focus | Video |
-| --- | --- | :---: |
-| [FortiGate firewall](https://github.com/luiggyencarnacion/FortiGate-Firewall-Security) | Segmentation, NAT and web filtering | <a href="https://youtu.be/mtmDt8vc2Wo"><img src="assets/youtube.svg" width="24" alt="Watch FortiGate firewall on YouTube" title="Watch in Spanish"></a> |
-| [FortiGate site-to-site VPN](https://github.com/luiggyencarnacion/FortiGate-Site-to-Site) | Routing and firewall policies across an IKEv2 tunnel | <a href="https://youtu.be/ROcTF2zv1cM"><img src="assets/youtube.svg" width="24" alt="Watch FortiGate site-to-site VPN on YouTube" title="Watch in Spanish"></a> |
-| [FortiGate client VPN](https://github.com/luiggyencarnacion/FortiGate-Client-to-Site) | Remote access to an internal network | <a href="https://youtu.be/yDqED0LhKa4"><img src="assets/youtube.svg" width="24" alt="Watch FortiGate client VPN on YouTube" title="Watch on YouTube"></a> |
-| [L2TP over IPsec](https://github.com/luiggyencarnacion/L2TP---IPSec-Client-to-Site-IKEv1) | Legacy remote access with IKEv1 | <a href="https://youtu.be/6oi4B4AzYZI"><img src="assets/youtube.svg" width="24" alt="Watch L2TP over IPsec on YouTube" title="Watch on YouTube"></a> |
-
-**Cisco VPNs · IKEv2**
-
-| Repository | Focus | Video |
-| --- | --- | :---: |
-| [Policy-based IPsec](https://github.com/luiggyencarnacion/IPSec-Policy-Based-IKEv2) | Traffic selection by policy | <a href="https://youtu.be/FGBrDfl0l4M"><img src="assets/youtube.svg" width="24" alt="Watch Policy-based IPsec on YouTube" title="Watch on YouTube"></a> |
-| [Route-based IPsec](https://github.com/luiggyencarnacion/IPSec-Route-Based-IKEv2) | Routing through a virtual tunnel interface | <a href="https://youtu.be/XTL4xfhdLcM"><img src="assets/youtube.svg" width="24" alt="Watch Route-based IPsec on YouTube" title="Watch on YouTube"></a> |
-| [GRE over IPsec](https://github.com/luiggyencarnacion/GRE-over-IPSec-IKEV2) | GRE encapsulation and IPsec protection | <a href="https://youtu.be/6pmo41XjzEM"><img src="assets/youtube.svg" width="24" alt="Watch GRE over IPsec on YouTube" title="Watch on YouTube"></a> |
-| [DMVPN Phase 3](https://github.com/luiggyencarnacion/DMVPN-Phase-3-IKEv2) | Dynamic paths between spokes | <a href="https://youtu.be/EZiGpsJHa4I"><img src="assets/youtube.svg" width="24" alt="Watch DMVPN Phase 3 on YouTube" title="Watch on YouTube"></a> |
-
-**Cisco VPNs · Legacy IKEv1**
-
-| Repository | Focus | Video |
-| --- | --- | :---: |
-| [Policy-based IPsec](https://github.com/luiggyencarnacion/IPSec-Policy-Based-IKEv1) | Policy selection with IKEv1 | <a href="https://youtu.be/NTHj-D605u0"><img src="assets/youtube.svg" width="24" alt="Watch Policy-based IPsec on YouTube" title="Watch on YouTube"></a> |
-| [Route-based IPsec](https://github.com/luiggyencarnacion/IPSec-Route-Based-IKEv1) | Virtual tunnel routing with IKEv1 | <a href="https://youtu.be/zqoZuOrbyUs"><img src="assets/youtube.svg" width="24" alt="Watch Route-based IPsec on YouTube" title="Watch on YouTube"></a> |
-| [GRE over IPsec](https://github.com/luiggyencarnacion/GRE-over-IPSec-IKEV1) | GRE and legacy tunnel negotiation | <a href="https://youtu.be/YI3SoW0QTUQ"><img src="assets/youtube.svg" width="24" alt="Watch GRE over IPsec on YouTube" title="Watch on YouTube"></a> |
-| [DMVPN Phase 2](https://github.com/luiggyencarnacion/DMVPN-Phase-2-IKEv1) | Direct spoke-to-spoke connectivity | <a href="https://youtu.be/nbtdNV7OZ1s"><img src="assets/youtube.svg" width="24" alt="Watch DMVPN Phase 2 on YouTube" title="Watch on YouTube"></a> |
+<table width="100%">
+  <thead><tr><th width="265">Repository</th><th width="500">Focus</th><th width="76">Video</th></tr></thead>
+  <tbody>
+    <tr><th colspan="3" align="left">Firewalls &amp; Remote Access</th></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/FortiGate-Firewall-Security">FortiGate firewall</a></td><td>Segmentation, NAT and web filtering</td><td align="center"><a href="https://youtu.be/mtmDt8vc2Wo"><img src="assets/youtube.svg" width="24" alt="Watch FortiGate firewall on YouTube" title="Watch in Spanish"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/FortiGate-Site-to-Site">FortiGate site-to-site VPN</a></td><td>Routing and firewall policies across an IKEv2 tunnel</td><td align="center"><a href="https://youtu.be/ROcTF2zv1cM"><img src="assets/youtube.svg" width="24" alt="Watch FortiGate site-to-site VPN on YouTube" title="Watch in Spanish"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/FortiGate-Client-to-Site">FortiGate client VPN</a></td><td>Remote access to an internal network</td><td align="center"><a href="https://youtu.be/yDqED0LhKa4"><img src="assets/youtube.svg" width="24" alt="Watch FortiGate client VPN on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/L2TP---IPSec-Client-to-Site-IKEv1">L2TP over IPsec</a></td><td>Legacy remote access with IKEv1</td><td align="center"><a href="https://youtu.be/6oi4B4AzYZI"><img src="assets/youtube.svg" width="24" alt="Watch L2TP over IPsec on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><th colspan="3" align="left">Cisco VPNs · IKEv2</th></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/IPSec-Policy-Based-IKEv2">Policy-based IPsec</a></td><td>Traffic selection by policy</td><td align="center"><a href="https://youtu.be/FGBrDfl0l4M"><img src="assets/youtube.svg" width="24" alt="Watch Policy-based IPsec on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/IPSec-Route-Based-IKEv2">Route-based IPsec</a></td><td>Routing through a virtual tunnel interface</td><td align="center"><a href="https://youtu.be/XTL4xfhdLcM"><img src="assets/youtube.svg" width="24" alt="Watch Route-based IPsec on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/GRE-over-IPSec-IKEV2">GRE over IPsec</a></td><td>GRE encapsulation and IPsec protection</td><td align="center"><a href="https://youtu.be/6pmo41XjzEM"><img src="assets/youtube.svg" width="24" alt="Watch GRE over IPsec on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/DMVPN-Phase-3-IKEv2">DMVPN Phase 3</a></td><td>Dynamic paths between spokes</td><td align="center"><a href="https://youtu.be/EZiGpsJHa4I"><img src="assets/youtube.svg" width="24" alt="Watch DMVPN Phase 3 on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><th colspan="3" align="left">Cisco VPNs · Legacy IKEv1</th></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/IPSec-Policy-Based-IKEv1">Policy-based IPsec</a></td><td>Policy selection with IKEv1</td><td align="center"><a href="https://youtu.be/NTHj-D605u0"><img src="assets/youtube.svg" width="24" alt="Watch Policy-based IPsec on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/IPSec-Route-Based-IKEv1">Route-based IPsec</a></td><td>Virtual tunnel routing with IKEv1</td><td align="center"><a href="https://youtu.be/zqoZuOrbyUs"><img src="assets/youtube.svg" width="24" alt="Watch Route-based IPsec on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/GRE-over-IPSec-IKEV1">GRE over IPsec</a></td><td>GRE and legacy tunnel negotiation</td><td align="center"><a href="https://youtu.be/YI3SoW0QTUQ"><img src="assets/youtube.svg" width="24" alt="Watch GRE over IPsec on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/DMVPN-Phase-2-IKEv1">DMVPN Phase 2</a></td><td>Direct spoke-to-spoke connectivity</td><td align="center"><a href="https://youtu.be/nbtdNV7OZ1s"><img src="assets/youtube.svg" width="24" alt="Watch DMVPN Phase 2 on YouTube" title="Watch on YouTube"></a></td></tr>
+  </tbody>
+</table>
 
 <img src="assets/divider.svg" alt="" width="100%" height="56">
 
@@ -176,15 +172,20 @@ Select ▶ below a banner to explore the labs. Video walkthroughs are in Spanish
 <details>
 <summary><strong>View Systems Administration &amp; Security Labs</strong></summary>
 
+<br>
+
 <p align="center">
   <img alt="Windows Server" src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge">
   <img alt="Active Directory" src="https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge">
   <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge">
 </p>
 
-| Repository | Focus | Video |
-| --- | --- | :---: |
-| [RemoteApp & RADIUS](https://github.com/luiggyencarnacion/RDS-RemoteApp-NPS-RADIUS-AAA) | Active Directory, application publishing and Cisco access through NPS | <a href="https://youtu.be/NWTpXmRnB28"><img src="assets/youtube.svg" width="24" alt="Watch RemoteApp &amp; RADIUS on YouTube" title="Watch in Spanish"></a> |
+<table width="100%">
+  <thead><tr><th width="265">Repository</th><th width="500">Focus</th><th width="76">Video</th></tr></thead>
+  <tbody>
+    <tr><td><a href="https://github.com/luiggyencarnacion/RDS-RemoteApp-NPS-RADIUS-AAA">RemoteApp &amp; RADIUS</a></td><td>Active Directory, application publishing and Cisco access through NPS</td><td align="center"><a href="https://youtu.be/NWTpXmRnB28"><img src="assets/youtube.svg" width="24" alt="Watch RemoteApp &amp; RADIUS on YouTube" title="Watch in Spanish"></a></td></tr>
+  </tbody>
+</table>
 
 <img src="assets/divider.svg" alt="" width="100%" height="56">
 
@@ -197,13 +198,18 @@ Select ▶ below a banner to explore the labs. Video walkthroughs are in Spanish
 <details>
 <summary><strong>View Blue Team &amp; SOC Labs</strong></summary>
 
+<br>
+
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
 </p>
 
-| Repository | Focus | Video |
-| --- | --- | :---: |
-| [SOC L2 SIEM Analyzer](https://github.com/luiggyencarnacion/SOC-L2-SIEM-Analyzer) | Python, YAML rules, incident correlation and PDF reports | — |
+<table width="100%">
+  <thead><tr><th width="265">Repository</th><th width="500">Focus</th><th width="76">Video</th></tr></thead>
+  <tbody>
+    <tr><td><a href="https://github.com/luiggyencarnacion/SOC-L2-SIEM-Analyzer">SOC L2 SIEM Analyzer</a></td><td>Python, YAML rules, incident correlation and PDF reports</td><td align="center">—</td></tr>
+  </tbody>
+</table>
 
 <img src="assets/divider.svg" alt="" width="100%" height="56">
 
@@ -216,6 +222,8 @@ Select ▶ below a banner to explore the labs. Video walkthroughs are in Spanish
 <details>
 <summary><strong>View Offensive Security Labs</strong></summary>
 
+<br>
+
 <p align="center">
   <img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
@@ -227,24 +235,22 @@ Select ▶ below a banner to explore the labs. Video walkthroughs are in Spanish
 
 These exercises run in isolated, authorized lab environments.
 
-**Switching**
-
-| Repository | Focus | Video |
-| --- | --- | :---: |
-| [DTP and VLAN hopping](https://github.com/luiggyencarnacion/DTP-VLAN-Hopping-Attack) | Trunk negotiation and VLAN isolation | <a href="https://youtu.be/ZccZ5Z78rd8"><img src="assets/youtube.svg" width="24" alt="Watch DTP and VLAN hopping on YouTube" title="Watch on YouTube"></a> |
-| [VTP](https://github.com/luiggyencarnacion/VTP-Attack) | VLAN database integrity | <a href="https://youtu.be/olk5iscsRW8"><img src="assets/youtube.svg" width="24" alt="Watch VTP on YouTube" title="Watch on YouTube"></a> |
-| [STP root election](https://github.com/luiggyencarnacion/STP-Claim-Root-Attack) | Changes in the switching topology | <a href="https://youtu.be/ve_pClKvqqo"><img src="assets/youtube.svg" width="24" alt="Watch STP root election on YouTube" title="Watch on YouTube"></a> |
-| [MAC flooding](https://github.com/luiggyencarnacion/MAC-Flooding-Attack) | Switch forwarding behavior | <a href="https://youtu.be/CuJQ9trv9tU"><img src="assets/youtube.svg" width="24" alt="Watch MAC flooding on YouTube" title="Watch on YouTube"></a> |
-| [CDP](https://github.com/luiggyencarnacion/CDP-DoS-Attack) | Protocol availability in a lab network | <a href="https://youtu.be/iSnmOQYDf_E"><img src="assets/youtube.svg" width="24" alt="Watch CDP on YouTube" title="Watch on YouTube"></a> |
-
-**LAN services**
-
-| Repository | Focus | Video |
-| --- | --- | :---: |
-| [ARP](https://github.com/luiggyencarnacion/ARP-MitM-Attack) | Address resolution and traffic integrity | <a href="https://youtu.be/TzIkY6gyWcc"><img src="assets/youtube.svg" width="24" alt="Watch ARP on YouTube" title="Watch on YouTube"></a> |
-| [DHCP spoofing](https://github.com/luiggyencarnacion/DHCP-Spoofing-Attack) | Trust in network configuration | <a href="https://youtu.be/JUfHl5T-SHE"><img src="assets/youtube.svg" width="24" alt="Watch DHCP spoofing on YouTube" title="Watch on YouTube"></a> |
-| [DHCP starvation](https://github.com/luiggyencarnacion/DHCP-Starvation-Attack) | Address pool availability | <a href="https://youtu.be/wa2fMp5PDNQ"><img src="assets/youtube.svg" width="24" alt="Watch DHCP starvation on YouTube" title="Watch on YouTube"></a> |
-| [DNS spoofing](https://github.com/luiggyencarnacion/DNS-Spoofing-Attack) | Name resolution and DNS response integrity | <a href="https://youtu.be/UX69aV284iA"><img src="assets/youtube.svg" width="24" alt="Watch DNS spoofing on YouTube" title="Watch on YouTube"></a> |
+<table width="100%">
+  <thead><tr><th width="265">Repository</th><th width="500">Focus</th><th width="76">Video</th></tr></thead>
+  <tbody>
+    <tr><th colspan="3" align="left">Switching</th></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/DTP-VLAN-Hopping-Attack">DTP and VLAN hopping</a></td><td>Trunk negotiation and VLAN isolation</td><td align="center"><a href="https://youtu.be/ZccZ5Z78rd8"><img src="assets/youtube.svg" width="24" alt="Watch DTP and VLAN hopping on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/VTP-Attack">VTP</a></td><td>VLAN database integrity</td><td align="center"><a href="https://youtu.be/olk5iscsRW8"><img src="assets/youtube.svg" width="24" alt="Watch VTP on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/STP-Claim-Root-Attack">STP root election</a></td><td>Changes in the switching topology</td><td align="center"><a href="https://youtu.be/ve_pClKvqqo"><img src="assets/youtube.svg" width="24" alt="Watch STP root election on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/MAC-Flooding-Attack">MAC flooding</a></td><td>Switch forwarding behavior</td><td align="center"><a href="https://youtu.be/CuJQ9trv9tU"><img src="assets/youtube.svg" width="24" alt="Watch MAC flooding on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/CDP-DoS-Attack">CDP</a></td><td>Protocol availability in a lab network</td><td align="center"><a href="https://youtu.be/iSnmOQYDf_E"><img src="assets/youtube.svg" width="24" alt="Watch CDP on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><th colspan="3" align="left">LAN services</th></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/ARP-MitM-Attack">ARP</a></td><td>Address resolution and traffic integrity</td><td align="center"><a href="https://youtu.be/TzIkY6gyWcc"><img src="assets/youtube.svg" width="24" alt="Watch ARP on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/DHCP-Spoofing-Attack">DHCP spoofing</a></td><td>Trust in network configuration</td><td align="center"><a href="https://youtu.be/JUfHl5T-SHE"><img src="assets/youtube.svg" width="24" alt="Watch DHCP spoofing on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/DHCP-Starvation-Attack">DHCP starvation</a></td><td>Address pool availability</td><td align="center"><a href="https://youtu.be/wa2fMp5PDNQ"><img src="assets/youtube.svg" width="24" alt="Watch DHCP starvation on YouTube" title="Watch on YouTube"></a></td></tr>
+    <tr><td><a href="https://github.com/luiggyencarnacion/DNS-Spoofing-Attack">DNS spoofing</a></td><td>Name resolution and DNS response integrity</td><td align="center"><a href="https://youtu.be/UX69aV284iA"><img src="assets/youtube.svg" width="24" alt="Watch DNS spoofing on YouTube" title="Watch on YouTube"></a></td></tr>
+  </tbody>
+</table>
 
 <img src="assets/divider.svg" alt="" width="100%" height="56">
 
@@ -256,6 +262,8 @@ These exercises run in isolated, authorized lab environments.
 
 <details>
 <summary><strong>View Cloud &amp; DevSecOps Labs</strong></summary>
+
+<br>
 
 <p align="center"><em>Coming soon</em></p>
 
