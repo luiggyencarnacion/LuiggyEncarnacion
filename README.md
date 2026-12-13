@@ -109,10 +109,12 @@ I like following a connection from end to end. Which route did it take? Which fi
 
 ## Labs
 
-Open a topic to explore the repositories. Video walkthroughs are in Spanish.
+Select ▶ below a banner to explore the labs. Video walkthroughs are in Spanish.
+
+<p><img src="assets/lab1.svg" width="100%" alt="Networking &amp; Security"></p>
 
 <details>
-<summary><img src="assets/lab1.svg" width="94%" alt="Networking &amp; Security"></summary>
+<summary><strong>View Networking &amp; Security Labs</strong></summary>
 
 <p align="center">
   <img alt="FortiGate" src="https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&amp;logo=fortinet&amp;logoColor=white">
@@ -153,8 +155,10 @@ Open a topic to explore the repositories. Video walkthroughs are in Spanish.
 
 </details>
 
+<p><img src="assets/lab2.svg" width="100%" alt="Systems Administration &amp; Security"></p>
+
 <details>
-<summary><img src="assets/lab2.svg" width="94%" alt="Systems Administration &amp; Security"></summary>
+<summary><strong>View Systems Administration &amp; Security Labs</strong></summary>
 
 <p align="center">
   <img alt="Windows Server" src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge">
@@ -170,8 +174,10 @@ Open a topic to explore the repositories. Video walkthroughs are in Spanish.
 
 </details>
 
+<p><img src="assets/lab3.svg" width="100%" alt="Blue Team &amp; SOC"></p>
+
 <details>
-<summary><img src="assets/lab3.svg" width="94%" alt="Blue Team &amp; SOC"></summary>
+<summary><strong>View Blue Team &amp; SOC Labs</strong></summary>
 
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
@@ -185,8 +191,10 @@ Open a topic to explore the repositories. Video walkthroughs are in Spanish.
 
 </details>
 
+<p><img src="assets/lab4.svg" width="100%" alt="Offensive Security"></p>
+
 <details>
-<summary><img src="assets/lab4.svg" width="94%" alt="Offensive Security"></summary>
+<summary><strong>View Offensive Security Labs</strong></summary>
 
 <p align="center">
   <img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white">
@@ -222,8 +230,10 @@ These exercises run in isolated, authorized lab environments.
 
 </details>
 
+<p><img src="assets/lab5.svg" width="100%" alt="Cloud &amp; DevSecOps"></p>
+
 <details>
-<summary><img src="assets/lab5.svg" width="94%" alt="Cloud &amp; DevSecOps"></summary>
+<summary><strong>View Cloud &amp; DevSecOps Labs</strong></summary>
 
 <p align="center"><em>Coming soon</em></p>
 
@@ -264,8 +274,10 @@ These exercises run in isolated, authorized lab environments.
 
 ### Education & Professional Development
 
+<p><img src="assets/cert1.svg" width="100%" alt="Cybersecurity"></p>
+
 <details>
-<summary><img src="assets/cert1.svg" width="94%" alt="Cybersecurity"></summary>
+<summary><strong>View Cybersecurity Credentials</strong></summary>
 
 | Credential or Activity | Issuer | Type |
 | --- | --- | --- |
@@ -283,8 +295,10 @@ These exercises run in isolated, authorized lab environments.
 
 </details>
 
+<p><img src="assets/cert2.svg" width="100%" alt="Cloud &amp; Infrastructure"></p>
+
 <details>
-<summary><img src="assets/cert2.svg" width="94%" alt="Cloud &amp; Infrastructure"></summary>
+<summary><strong>View Cloud &amp; Infrastructure Credentials</strong></summary>
 
 | Credential or Activity | Issuer | Type |
 | --- | --- | --- |
@@ -298,8 +312,10 @@ These exercises run in isolated, authorized lab environments.
 
 </details>
 
+<p><img src="assets/cert3.svg" width="100%" alt="Networking &amp; Systems"></p>
+
 <details>
-<summary><img src="assets/cert3.svg" width="94%" alt="Networking &amp; Systems"></summary>
+<summary><strong>View Networking &amp; Systems Credentials</strong></summary>
 
 | Credential or Activity | Issuer | Type |
 | --- | --- | --- |
@@ -313,8 +329,10 @@ These exercises run in isolated, authorized lab environments.
 
 </details>
 
+<p><img src="assets/cert4.svg" width="100%" alt="Software Development"></p>
+
 <details>
-<summary><img src="assets/cert4.svg" width="94%" alt="Software Development"></summary>
+<summary><strong>View Software Development Credentials</strong></summary>
 
 | Credential or Activity | Issuer | Type |
 | --- | --- | --- |
